@@ -1,0 +1,8 @@
+{
+  "name": "Data to Decisions",
+  "description": "Interactive Business Intelligence & Data Visualization Lab — Visualize. Analyse. Communicate. Decide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
